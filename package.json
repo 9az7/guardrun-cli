@@ -1,0 +1,15 @@
+{
+  "name": "guardrun-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Guardrail rule runner for prompt bundle outputs",
+  "author": "Logan Brooks",
+  "bin": {
+    "guardrun": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
